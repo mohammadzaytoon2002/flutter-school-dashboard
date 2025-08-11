@@ -1,0 +1,70 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="calendarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Calendar Base -->
+  <rect x="15" y="25" width="90" height="80" rx="5" fill="url(#calendarGradient)"/>
+  
+  <!-- Calendar Header -->
+  <rect x="15" y="25" width="90" height="20" rx="5" fill="#5A67D8"/>
+  
+  <!-- Binding Rings -->
+  <circle cx="30" cy="20" r="4" fill="#4A5568"/>
+  <circle cx="50" cy="20" r="4" fill="#4A5568"/>
+  <circle cx="70" cy="20" r="4" fill="#4A5568"/>
+  <circle cx="90" cy="20" r="4" fill="#4A5568"/>
+  
+  <!-- Ring holes -->
+  <circle cx="30" cy="20" r="2" fill="white"/>
+  <circle cx="50" cy="20" r="2" fill="white"/>
+  <circle cx="70" cy="20" r="2" fill="white"/>
+  <circle cx="90" cy="20" r="2" fill="white"/>
+  
+  <!-- Calendar Grid -->
+  <!-- Week headers -->
+  <text x="25" y="40" font-family="Arial" font-size="8" fill="white">S</text>
+  <text x="35" y="40" font-family="Arial" font-size="8" fill="white">M</text>
+  <text x="45" y="40" font-family="Arial" font-size="8" fill="white">T</text>
+  <text x="55" y="40" font-family="Arial" font-size="8" fill="white">W</text>
+  <text x="65" y="40" font-family="Arial" font-size="8" fill="white">T</text>
+  <text x="75" y="40" font-family="Arial" font-size="8" fill="white">F</text>
+  <text x="85" y="40" font-family="Arial" font-size="8" fill="white">S</text>
+  
+  <!-- Date squares -->
+  <!-- Week 1 -->
+  <rect x="22" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="32" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="42" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="52" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="62" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="72" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="82" y="50" width="8" height="8" fill="white" opacity="0.8"/>
+  
+  <!-- Week 2 -->
+  <rect x="22" y="62" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="32" y="62" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="42" y="62" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="52" y="62" width="8" height="8" fill="#FFD700"/>  <!-- Highlighted date -->
+  <rect x="62" y="62" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="72" y="62" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="82" y="62" width="8" height="8" fill="white" opacity="0.8"/>
+  
+  <!-- Week 3 -->
+  <rect x="22" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="32" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="42" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="52" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="62" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="72" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  <rect x="82" y="74" width="8" height="8" fill="white" opacity="0.8"/>
+  
+  <!-- Some sample date numbers -->
+  <text x="26" y="57" font-family="Arial" font-size="6" fill="#333">1</text>
+  <text x="36" y="57" font-family="Arial" font-size="6" fill="#333">2</text>
+  <text x="46" y="57" font-family="Arial" font-size="6" fill="#333">3</text>
+  <text x="56" y="69" font-family="Arial" font-size="6" fill="#333">15</text>
+</svg>

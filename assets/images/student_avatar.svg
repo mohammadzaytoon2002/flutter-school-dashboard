@@ -1,0 +1,29 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="studentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="40" cy="40" r="38" fill="url(#studentGradient)"/>
+  
+  <!-- Face -->
+  <circle cx="40" cy="32" r="12" fill="white" opacity="0.9"/>
+  
+  <!-- Eyes -->
+  <circle cx="36" cy="30" r="2" fill="#333"/>
+  <circle cx="44" cy="30" r="2" fill="#333"/>
+  
+  <!-- Smile -->
+  <path d="M35 35 Q40 38 45 35" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Body -->
+  <path d="M28 52 Q40 45 52 52 L52 70 L28 70 Z" fill="white" opacity="0.9"/>
+  
+  <!-- Graduation Cap -->
+  <path d="M30 20 L50 20 L52 25 L50 30 L30 30 L28 25 Z" fill="#FFD700"/>
+  <rect x="38" y="30" width="4" height="6" fill="#FFD700"/>
+  <circle cx="40" cy="37" r="1.5" fill="#FFD700"/>
+</svg>

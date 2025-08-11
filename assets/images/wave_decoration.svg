@@ -1,0 +1,28 @@
+<svg width="800" height="200" viewBox="0 0 800 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#764ba2;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#667eea;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <linearGradient id="waveGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4ECDC4;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#45B7D1;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#4ECDC4;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  
+  <!-- First wave -->
+  <path d="M0,100 Q200,50 400,100 T800,100 L800,200 L0,200 Z" 
+        fill="url(#waveGradient1)"/>
+  
+  <!-- Second wave -->
+  <path d="M0,120 Q150,80 300,120 T600,120 Q700,140 800,120 L800,200 L0,200 Z" 
+        fill="url(#waveGradient2)"/>
+  
+  <!-- Third wave (subtle) -->
+  <path d="M0,140 Q100,120 200,140 T400,140 Q500,160 600,140 Q700,120 800,140 L800,200 L0,200 Z" 
+        fill="white" 
+        opacity="0.7"/>
+</svg>

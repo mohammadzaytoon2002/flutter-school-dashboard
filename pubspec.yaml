@@ -1,0 +1,58 @@
+name: edu_portal
+description: A comprehensive school management application with modern UI/UX
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI and Design
+  cupertino_icons:
+  google_fonts: 
+  lucide_icons: 
+  
+  # State Management
+  provider:
+  
+  # Navigation
+  go_router: 
+  
+  # Animations
+  flutter_animate: 
+  lottie: 
+  shimmer: 
+  flutter_staggered_animations:
+  confetti:
+  
+  # UI Components
+  fl_chart:
+  calendar_date_picker2: 
+  flutter_svg: 
+  cached_network_image: 
+  
+  # Utils
+  intl:
+  shared_preferences: 
+  uuid: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
+  
+  generate: true

@@ -1,0 +1,54 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="buildingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky Background -->
+  <rect width="200" height="150" fill="url(#skyGradient)"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="40" cy="30" rx="15" ry="8" fill="white" opacity="0.8"/>
+  <ellipse cx="160" cy="25" rx="20" ry="10" fill="white" opacity="0.8"/>
+  
+  <!-- Main Building -->
+  <rect x="50" y="60" width="100" height="90" fill="url(#buildingGradient)"/>
+  
+  <!-- Roof -->
+  <polygon points="45,60 100,30 155,60" fill="#8B4513"/>
+  
+  <!-- Windows -->
+  <rect x="65" y="75" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="85" y="75" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="105" y="75" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="125" y="75" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  
+  <rect x="65" y="105" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="85" y="105" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="105" y="105" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="125" y="105" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Main Door -->
+  <rect x="92" y="125" width="16" height="25" fill="#8B4513"/>
+  <circle cx="105" cy="137" r="2" fill="#FFD700"/>
+  
+  <!-- Flag Pole -->
+  <rect x="25" y="50" width="3" height="60" fill="#8B4513"/>
+  <rect x="28" y="50" width="20" height="12" fill="#FF6B6B"/>
+  
+  <!-- Trees -->
+  <rect x="15" y="120" width="6" height="30" fill="#8B4513"/>
+  <circle cx="18" cy="120" r="12" fill="#32CD32"/>
+  
+  <rect x="175" y="115" width="6" height="35" fill="#8B4513"/>
+  <circle cx="178" cy="115" r="15" fill="#32CD32"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="140" width="200" height="10" fill="#90EE90"/>
+</svg>
